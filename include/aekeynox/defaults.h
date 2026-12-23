@@ -77,8 +77,8 @@
 
 // Outer Keys
 
-#if defined KB_EXTRA_LAYERS_NONE || \
-  (defined KB_EXTRA_LAYERS_AUTO && defined KB_LAYOUT_QWERTY_INTL)
-  // enable outer alpha keys if needed
-  #define USE_ALPHA_ON_OUTER_KEYS
-#endif
+// #if defined KB_EXTRA_LAYERS_NONE || \
+//   (defined KB_EXTRA_LAYERS_AUTO && defined KB_LAYOUT_QWERTY_INTL)
+//   // enable outer alpha keys if needed
+//   #define USE_ALPHA_ON_OUTER_KEYS
+// #endif
